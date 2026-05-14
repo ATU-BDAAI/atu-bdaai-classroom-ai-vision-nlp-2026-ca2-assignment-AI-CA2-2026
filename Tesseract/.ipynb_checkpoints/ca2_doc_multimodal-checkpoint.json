@@ -1,0 +1,81 @@
+{
+  "source_image": "doc_largest_image.png",
+  "page_size": {
+    "height": 784,
+    "width": 1264
+  },
+  "n_regions": 3,
+  "n_words": 17,
+  "regions": [
+    {
+      "region_id": 0,
+      "region_type": "dominant",
+      "bbox": {
+        "x": 0,
+        "y": 373,
+        "w": 1264,
+        "h": 411
+      },
+      "word_count": 17,
+      "ocr_text": "Neer EB” MLE re eee ¥, i AS ~ - _ = ms i. ch “oe Sr",
+      "entities": [
+        {
+          "text": "MLE",
+          "label": "ORG"
+        },
+        {
+          "text": "¥",
+          "label": "FAC"
+        },
+        {
+          "text": "i. ch “oe Sr",
+          "label": "PERSON"
+        }
+      ],
+      "sentiment": {
+        "neg": 0.0,
+        "neu": 1.0,
+        "pos": 0.0,
+        "compound": 0.0
+      }
+    },
+    {
+      "region_id": 1,
+      "region_type": "band",
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 1264,
+        "h": 229
+      },
+      "word_count": 0,
+      "ocr_text": "",
+      "entities": [],
+      "sentiment": {
+        "neg": 0.0,
+        "neu": 0.0,
+        "pos": 0.0,
+        "compound": 0.0
+      }
+    },
+    {
+      "region_id": 2,
+      "region_type": "detail",
+      "bbox": {
+        "x": 0,
+        "y": 243,
+        "w": 72,
+        "h": 27
+      },
+      "word_count": 0,
+      "ocr_text": "",
+      "entities": [],
+      "sentiment": {
+        "neg": 0.0,
+        "neu": 0.0,
+        "pos": 0.0,
+        "compound": 0.0
+      }
+    }
+  ]
+}
